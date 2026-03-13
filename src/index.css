@@ -1,13 +1,207 @@
 body {
+  font-family: sans-serif;
+  background: #f5f5f5;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
 }
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 28px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+h1, h2 { margin: 0 0 16px; }
+h2 { font-size: 16px; margin-top: 8px; }
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 12px 0 4px;
+}
+
+input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 12px;
+  padding: 9px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+hr { margin: 20px 0; border: none; border-top: 1px solid #eee; }
+
+.hint { font-size: 12px; color: #888; margin: -8px 0 12px; }
+
+.share-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f0f4ff;
+  border-radius: 5px;
+  padding: 8px 12px;
+  margin-top: 12px;
+  font-size: 13px;
+  word-break: break-all;
+}
+
+.share-row button { margin: 0; padding: 5px 10px; font-size: 12px; }
+
+.add-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.add-form input { margin: 0; }
+.add-form button { margin: 0; white-space: nowrap; }
+
+ul { list-style: none; padding: 0; margin: 0; }
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.badge {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.badge.criada     { background: #eee;    color: #666; }
+.badge.iniciada   { background: #dcfce7; color: #166534; }
+.badge.finalizada { background: #ede9fe; color: #5b21b6; }
+
+.li-actions { display: flex; align-items: center; gap: 6px; }
+
+.btn-sm {
+  padding: 4px 10px;
+  font-size: 12px;
+  margin: 0;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-resultado { background: #7c3aed; }
+
+.btn-geral {
+  width: 100%;
+  margin-top: 14px;
+  padding: 10px;
+  background: #f0f4ff;
+  color: #2563eb;
+  border: 1px solid #c7d7ff;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-voltar {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 16px;
+}
+
+.relatorio-bloco { margin-bottom: 24px; }
+.relatorio-bloco h3 { font-size: 14px; margin-bottom: 8px; }
+
+.tabela-votos {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tabela-votos th, .tabela-votos td {
+  text-align: left;
+  padding: 7px 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.tabela-votos th { background: #f9f9f9; font-weight: 600; }
+.tabela-votos tfoot td { border-top: 2px solid #ddd; border-bottom: none; }
+
+.questao-titulo {
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.calculadora {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.btn-numero {
+  width: 100%;
+  aspect-ratio: 1;
+  font-size: 28px;
+  font-weight: 600;
+  background: #f0f4ff;
+  color: #2563eb;
+  border: 2px solid #c7d7ff;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 0;
+  transition: background 0.1s;
+}
+
+.btn-numero:hover { background: #dbeafe; }
+.btn-numero:active { background: #bfdbfe; }
+
+.aviso {
+  text-align: center;
+  padding: 24px 0;
+  color: #555;
+}
+
+.aviso-sucesso { color: #166534; }
+
+.aviso-icon {
+  font-size: 32px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.aviso p { margin: 0; font-size: 15px; }
